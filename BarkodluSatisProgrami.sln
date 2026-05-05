@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.32014.148
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BarkodluSatisProgramı", "WindowsFormsApp2\BarkodluSatisProgramı.csproj", "{D3A93FE4-E3F2-44E4-926A-AB3D3B1AB2AF}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "BarkodluSatisProjeSetup", "BarkodluSatisProjeSetup\BarkodluSatisProjeSetup.vdproj", "{D504AA21-B375-483C-B44E-ED1A84F3D92C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D3A93FE4-E3F2-44E4-926A-AB3D3B1AB2AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3A93FE4-E3F2-44E4-926A-AB3D3B1AB2AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3A93FE4-E3F2-44E4-926A-AB3D3B1AB2AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3A93FE4-E3F2-44E4-926A-AB3D3B1AB2AF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D504AA21-B375-483C-B44E-ED1A84F3D92C}.Debug|Any CPU.ActiveCfg = Debug
+		{D504AA21-B375-483C-B44E-ED1A84F3D92C}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6795CEEE-5655-4E1D-B93B-F8AEB66C0F9E}
+	EndGlobalSection
+EndGlobal

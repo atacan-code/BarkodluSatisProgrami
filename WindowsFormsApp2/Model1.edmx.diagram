@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="ecb3e552be8642c3a6e192cd8c89aaeb" Name="Diagram1">
+        <EntityTypeShape EntityType="BarkodluSatisModel.Urun" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BarkodluSatisModel.Terazi" Width="1.5" PointX="2.375" PointY="0.75" />
+        <EntityTypeShape EntityType="BarkodluSatisModel.HizliUrun" Width="1.5" PointX="4" PointY="0.75" />
+        <EntityTypeShape EntityType="BarkodluSatisModel.Islem" Width="1.5" PointX="7.25" PointY="0.75" />
+        <EntityTypeShape EntityType="BarkodluSatisModel.Satis" Width="1.5" PointX="8.875" PointY="0.75" />
+        <EntityTypeShape EntityType="BarkodluSatisModel.IslemOzet" Width="1.5" PointX="5.625" PointY="0.75" />
+        <EntityTypeShape EntityType="BarkodluSatisModel.UrunGrup" Width="1.5" PointX="10.5" PointY="0.75" />
+        <EntityTypeShape EntityType="BarkodluSatisModel.Barkod" Width="1.5" PointX="12.125" PointY="0.75" />
+        <EntityTypeShape EntityType="BarkodluSatisModel.StokHareket" Width="1.5" PointX="12.125" PointY="2.375" />
+        <EntityTypeShape EntityType="BarkodluSatisModel.Sabit" Width="1.5" PointX="13.75" PointY="0.75" />
+        <EntityTypeShape EntityType="BarkodluSatisModel.Kullanici" Width="1.5" PointX="10.5" PointY="2.375" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
